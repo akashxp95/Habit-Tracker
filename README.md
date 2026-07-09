@@ -15,3 +15,4 @@ python habit_tracker.py add "Read for 20 mins"
 python habit_tracker.py list
 python habit_tracker.py done 1
 python habit_tracker.py reset
+python habit_tracker.py edited
