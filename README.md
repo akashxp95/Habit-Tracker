@@ -16,3 +16,4 @@ python habit_tracker.py list
 python habit_tracker.py done 1
 python habit_tracker.py reset
 python habit_tracker.py edited
+python habit_trwcker.py modified
